@@ -1,0 +1,46 @@
+/* GTA Rockstar Theme Typing Text */
+
+.text-type {
+  display: inline-block;
+  white-space: pre-wrap;
+  font-family: "Montserrat", sans-serif;
+  margin-top: 120px;
+  margin-bottom: 20px;
+
+  /* Rockstar style */
+  font-size: 9dvh;
+  font-weight: 900;
+  letter-spacing: 2px;
+
+  /* Gold glow like Rockstar */
+  background: linear-gradient(90deg, #ffcc00, #ffdd55, #ffcc00);
+  -webkit-background-clip: text;
+  color: transparent;
+
+  text-shadow: 
+    0px 0px 12px rgba(255, 204, 0, 0.5),
+    0px 0px 20px rgba(255, 204, 0, 0.3);
+}
+
+.text-type__cursor {
+  margin-left: 0.3rem;
+  font-weight: 900;
+  color: #ffcc00;
+
+  /* cursor glow */
+  text-shadow: 0px 0px 10px rgba(255, 204, 0, 0.7);
+}
+
+.text-type__cursor--hidden {
+  display: none;
+}
+
+/* Smooth fade-in */
+.text-type__content {
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(5px); }
+  to   { opacity: 1; transform: translateY(0); }
+}

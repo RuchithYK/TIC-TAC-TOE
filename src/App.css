@@ -1,0 +1,183 @@
+/* -------------------------------
+   GLOBAL STYLES - GTA / GAME THEME
+----------------------------------*/
+body {
+  margin: 0;
+  padding: 0;
+  background: #000;
+  font-family: "Montserrat", sans-serif;
+  overflow-x: hidden;
+
+  /* GTA-style background */
+  background-image: radial-gradient(circle at top, #1b1b1b, #000);
+  background-attachment: fixed;
+}
+
+
+/* -------------------------------
+   GAME AREA WRAPPER
+----------------------------------*/
+.Game-area {
+  width: 100%;
+  min-height: 100vh;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  /* Rockstar neon border glow */
+  border: 2px solid rgba(255, 204, 0, 0.1);
+  backdrop-filter: blur(12px);
+}
+
+
+/* -------------------------------
+   BUTTON GRID (TIC TAC TOE)
+----------------------------------*/
+.btn-area {
+  display: grid;
+  grid-template-columns: repeat(3, 120px);
+  gap: 18px;
+  margin-top: 40px;
+}
+
+
+/* -------------------------------
+   GAME CELL BUTTONS
+----------------------------------*/
+#btn {
+  width: 120px;
+  height: 120px;
+
+  font-size: 3rem;
+  font-weight: 900;
+  color: #ffcc00;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: rgba(25, 25, 25, 0.65);
+  border: 2px solid rgba(255, 204, 0, 0.4);
+
+  border-radius: 18px;
+
+  cursor: pointer;
+  transition: 0.25s ease-in-out;
+
+  text-shadow: 0 0 10px rgba(255, 204, 0, 0.7);
+}
+
+#btn:hover {
+  transform: scale(1.08);
+  border-color: #ffcc00;
+  box-shadow: 0px 0px 20px rgba(255, 204, 0, 0.4);
+}
+
+
+/* -------------------------------
+   RESET BUTTON
+----------------------------------*/
+#reset-btn {
+  margin-top: 50px;
+
+  padding: 12px 30px;
+  border-radius: 14px;
+
+  background: rgba(255, 204, 0, 0.1);
+  border: 2px solid #ffcc00;
+
+  color: #ffcc00;
+  font-weight: 700;
+  font-size: 1.2rem;
+
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+#reset-btn:hover {
+  background: #ffcc00;
+  color: #000;
+  transform: scale(1.05);
+  box-shadow: 0px 0px 20px rgba(255, 204, 0, 0.5);
+}
+
+
+/* -------------------------------
+   RESPONSIVENESS - BIG TABLETS
+----------------------------------*/
+@media (max-width: 1024px) {
+  .btn-area {
+    grid-template-columns: repeat(3, 100px);
+  }
+
+  #btn {
+    width: 100px;
+    height: 100px;
+    font-size: 2.5rem;
+  }
+}
+
+
+/* -------------------------------
+   RESPONSIVENESS - NORMAL PHONES
+----------------------------------*/
+@media (max-width: 768px) {
+  .btn-area {
+    grid-template-columns: repeat(3, 90px);
+    gap: 15px;
+  }
+
+  #btn {
+    width: 90px;
+    height: 90px;
+    font-size: 2.2rem;
+  }
+
+  #reset-btn {
+    font-size: 1rem;
+  }
+}
+
+
+/* -------------------------------
+   RESPONSIVENESS - SMALL PHONES
+----------------------------------*/
+@media (max-width: 480px) {
+  .btn-area {
+    grid-template-columns: repeat(3, 75px);
+    gap: 14px;
+  }
+
+  #btn {
+    width: 75px;
+    height: 75px;
+    font-size: 1.9rem;
+  }
+
+  #reset-btn {
+    padding: 10px 26px;
+    font-size: 0.9rem;
+  }
+}
+
+
+/* -------------------------------
+   VERY SMALL PHONES (OLD DEVICES)
+----------------------------------*/
+@media (max-width: 360px) {
+  .btn-area {
+    grid-template-columns: repeat(3, 65px);
+    gap: 12px;
+  }
+
+  #btn {
+    width: 65px;
+    height: 65px;
+    font-size: 1.8rem;
+  }
+
+  #reset-btn {
+    font-size: 0.85rem;
+  }
+}
